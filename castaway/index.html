@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="header-link" href="#">
+        <img class="header-link__logo" src="media/IMAGE.png" alt="logo" />
+      </a>
+      <nav class="header-nav">
+        <ul class="header-nav-list">
+          <li class="header-nav__item">
+            <a
+              class="header-nav-item__link header-nav-item__link_active"
+              href="#"
+              >Home</a
+            >
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav-item__link" href="#">Episodes</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav-item__link" href="#">About</a>
+          </li>
+          <li class="header-nav__item">
+            <a class="header-nav-item__link" href="#">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <section class="welcome">
+        <div class="welcome-container">
+          <img src="/media/img-1.jpg" alt="" class="welcome__img" />
+          <img src="/media/lines.png" alt="" class="welcome__lines" />
+        </div>
+        <div class="welcome-block">
+          <h1 class="welcome-block-title">
+            Take your <br />
+            podcast to the <br />
+            <span class="welcome-block-title-underline"
+              >next
+              <img
+                src="media/line.svg"
+                alt=""
+                class="welcome-block-title__line-img"
+            /></span>
+            <span class="welcome-block-title__strong">level</span>
+          </h1>
+          <p class="welcome-block-text">Listen on</p>
+          <ul class="welcome-block-list">
+            <li class="welcome-block-item">
+              <a href="#" class="welcome-block-link">
+                <img
+                  src="/media/spotify.svg"
+                  alt="Spotify"
+                  class="welcome-block__icon"
+                />
+              </a>
+            </li>
+            <li class="welcome-block-item">
+              <a href="#" class="welcome-block-link">
+                <img
+                  src="/media/red-icon.svg"
+                  alt=""
+                  class="welcome-block__icon"
+                />
+              </a>
+            </li>
+            <li class="welcome-block-item">
+              <a href="#" class="welcome-block-link">
+                <img
+                  src="/media/sound.svg"
+                  alt=""
+                  class="welcome-block__icon"
+                />
+              </a>
+            </li>
+            <li class="welcome-block-item">
+              <a href="#" class="welcome-block-link">
+                <img
+                  src="/media/pink-icon.svg"
+                  alt=""
+                  class="welcome-block__icon"
+                />
+              </a>
+            </li>
+            <li class="welcome-block-item">
+              <a href="#" class="welcome-block-link">
+                <img
+                  src="/media/white-icon.svg"
+                  alt=""
+                  class="welcome-block__icon"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="episodes">
+        <div class="episodes-container">
+          <h2 class="episodes__title">Latest episodes</h2>
+          <button class="episodes__btn">View all episodes</button>
+        </div>
+        <ul class="episodes-list">
+          <li class="episodes-item">
+            <article class="episodes-article">
+              <div class="episodes-block">
+                <img
+                  src="/media/episodes-1.jpg"
+                  alt="headphones"
+                  class="episodes__img"
+                />
+              </div>
+              <div class="episodes-info">
+                <span class="episodes__tag">Gear</span>
+                <h5 class="episodes__subtitle">Episode</h5>
+                <h3 class="episodes-article__title">
+                  Should you get <br />outboard audio gear?
+                </h3>
+                <p class="episodes__descr">
+                  Is hardware really worth it when it comes to podcasting? The
+                  answer is...it depends. Here’s our reasons on why you might
+                  want to consider picking something up.
+                </p>
+                <button class="episodes-article__btn">
+                  View Episode Details
+                </button>
+              </div>
+            </article>
+          </li>
+          <li class="episodes-item">
+            <article class="episodes-article">
+              <div class="episodes-block">
+                <img
+                  src="/media/episodes-2.jpg"
+                  alt="mic"
+                  class="episodes__img"
+                />
+              </div>
+              <div class="episodes-info">
+                <span class="episodes__tag">Tips & Tricks</span>
+                <h5 class="episodes__subtitle">Episode 2</h5>
+                <h3 class="episodes-article__title">
+                  Mic tricks to take you <br />to the next level
+                </h3>
+                <p class="episodes__descr">
+                  Stop rolling with those default settings on your mic. These
+                  small tweaks will take you from sounding good to great.
+                </p>
+                <button class="episodes-article__btn">
+                  View Episode Details
+                </button>
+              </div>
+            </article>
+          </li>
+          <li class="episodes-item">
+            <article class="episodes-article">
+              <div class="episodes-block">
+                <img
+                  src="/media/episodes-3.jpg"
+                  alt="man recording a podcast with a microphone and headphones"
+                  class="episodes__img"
+                />
+              </div>
+              <div class="episodes-info">
+                <span class="episodes__tag">Gear</span>
+                <h5 class="episodes__subtitle">Episode 1</h5>
+                <h3 class="episodes-article__title">
+                  The best microphone <br />under $200
+                </h3>
+                <p class="episodes__descr">
+                  With so many microphones on the market, how are you supposed
+                  to know what’s the best? Take a look at our top picks.
+                </p>
+                <button class="episodes-article__btn">
+                  View Episode Details
+                </button>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+      <section class="person">
+        <div class="person-container">
+          <img src="" alt="" class="person__icon">
+          <h5 class="person__subtitle"></h5>
+          <h3 class="person__title"></h3>
+          <p class="person__text"></p>
+          <p class="person__text"></p>
+        </div>
+        <div class="person-block">
+          <img src="" alt="" class="person-block__img">
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
